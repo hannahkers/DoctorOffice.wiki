@@ -1,0 +1,1 @@
+**Challenge Space:** where the environment directly challenges the player. 
