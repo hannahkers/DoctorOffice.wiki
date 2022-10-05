@@ -8,7 +8,7 @@ The detectives office is not a difficult level. It is used as a negative space i
 
 ## Gestalt Principles  
 * Emergence  
- ** 
+** 
 
 ## World Explanation      
 
