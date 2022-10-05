@@ -8,7 +8,7 @@ The detectives office is not a difficult level. It is used as a negative space i
 
 ## Gestalt Principles  
 * Emergence  
-  * 
+  * The detectives office is going to be very generic. The composition as a whole will allow the player to see and recognize important elements without confusion.
 
 ## World Explanation      
 
