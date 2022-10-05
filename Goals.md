@@ -14,6 +14,10 @@ The detectives office is not a difficult level. It is used as a negative space i
 
 
 ## World Explanation      
+* Narrative  
+  * Play as a Private Investigators sister who hasn't heard from him in weeks. You arrive in his city and head straight to his office. When you arrive, the door is cracked open and you can feel something is off immediately. Use clues in his office to figure out what he is investigating and follow in his footprints to find him!  
 
 
 ## Properties of Living Structures  
+![Diagrams-for-Alexanders-fifteen-properties-of-living-structures](https://user-images.githubusercontent.com/92752125/194105683-cb2a6bce-581b-4cb9-8447-061bee816b62.jpg)
+
