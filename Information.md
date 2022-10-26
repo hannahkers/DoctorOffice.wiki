@@ -3,4 +3,5 @@
 
 
 **Top-down Map:**
-![DetectiveOffice1](https://user-images.githubusercontent.com/92752125/194106132-181db11d-96a3-4aa9-aa0e-0217f903b047.png)
+![image](https://user-images.githubusercontent.com/92752125/198140012-155784aa-ff50-4598-adcb-e26a95c738be.png)
+
