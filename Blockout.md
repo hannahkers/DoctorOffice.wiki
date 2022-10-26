@@ -1,3 +1,8 @@
+## Imperative Goals
+* **Collect:** Collect a given list of items
+* **Solve:** While collecting the items, uncover/solve the story
+
+## Blockout Screenshots
 ![Screenshot 2022-10-26 153544](https://user-images.githubusercontent.com/92752125/198140720-52ba2fc9-b7e5-4a46-a669-8b90df625d00.png)
 ![Screenshot 2022-10-26 153636](https://user-images.githubusercontent.com/92752125/198140724-a45811f5-0b40-4207-86de-0437be26827a.png)
 ![Screenshot 2022-10-26 153737](https://user-images.githubusercontent.com/92752125/198140727-12cf6aa3-43a0-44ee-a8e3-81779fa737bf.png)
