@@ -4,7 +4,9 @@
 
 ## Information
 * First person exploration game
-* Player plays as a child at the doctors office 
+* Player plays as a child at the doctors office unsure why they are there
+* Something happens/time stops (need to decide what that is)
+
 
 
 ## Blockout Screenshots
